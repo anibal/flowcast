@@ -1,0 +1,45 @@
+# ── Mix / Elixir ─────────────────────────────────────────────────────────────
+/_build/
+/deps/
+/doc/
+/cover/
+/.fetch
+erl_crash.dump
+*.ez
+*.beam
+/tmp/
+flowcast-*.tar
+
+# ── Phoenix / Assets ──────────────────────────────────────────────────────────
+/priv/static/assets/
+/priv/static/cache_manifest.json
+
+# ── Node / JS toolchain (esbuild, Tailwind, npm) ─────────────────────────────
+/assets/node_modules/
+npm-debug.log
+yarn-error.log
+.pnpm-debug.log
+
+# ── Secrets & environment ─────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+!.env.test.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# ── Elixir LS / editor tooling ────────────────────────────────────────────────
+.elixir_ls/
+.elixir-tools/
+.lexical/
+
+# ── OS & editor noise ─────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
+*.iml
